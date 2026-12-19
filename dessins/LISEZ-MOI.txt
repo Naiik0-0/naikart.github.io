@@ -1,0 +1,12 @@
+COMMENT AJOUTER UN DESSIN
+
+1. Mets ton image dans ce dossier (png, jpg ou webp, environ 1000 pixels de large).
+2. Ouvre le fichier liste.js avec le Bloc-notes.
+3. Copie une ligne et change le nom du fichier et le titre.
+4. Enregistre. Ton dessin apparaît dans la galerie.
+
+Conseils :
+- Garde la virgule a la fin de chaque ligne.
+- Pas d'espaces ni d'accents dans le nom du fichier (exemple : mon-dessin.png).
+- Ajoute "large" ou "grand" a la fin d'une ligne pour une carte plus grande.
+- Pour enlever un dessin, supprime sa ligne.
